@@ -35,7 +35,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q JarvisAI_Android_Project.zip -d project
+        run: unzip -q "JarvisAI_Android_Project (1).zip" -d project
 
       - name: Build APK
         working-directory: project
